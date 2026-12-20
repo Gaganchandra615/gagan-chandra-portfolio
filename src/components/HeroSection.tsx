@@ -22,7 +22,7 @@ export function HeroSection() {
           </span>
         </div>
 
-        <h1 className="hero-reveal font-display text-[2.15rem] font-semibold tracking-[0.11em] text-gold-gradient uppercase sm:text-6xl sm:tracking-[0.14em] md:text-7xl lg:text-[5.25rem] lg:leading-[1.06]">
+        <h1 className="hero-reveal font-display text-[2rem] leading-[1.15] font-semibold tracking-[0.1em] text-gold-gradient uppercase sm:text-5xl sm:tracking-[0.12em] md:text-6xl lg:text-[4.5rem] lg:leading-[1.08]">
           {PROFILE.displayName}
         </h1>
 

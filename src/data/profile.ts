@@ -44,7 +44,7 @@ export interface JourneyItem {
 
 export const SITE_URL =
   process.env.NEXT_PUBLIC_SITE_URL?.replace(/\/$/, "") ||
-  "https://gaganchandra.vercel.app";
+  "https://gagan-chandra-portfolio.vercel.app";
 
 export const PROFILE = {
   name: "Chebolu Gagan Chandra",
@@ -53,7 +53,7 @@ export const PROFILE = {
   headline: "Student. Creator. Explorer.",
   title: "Chebolu Gagan Chandra | B.Tech Student at MVGR College of Engineering",
   metaDescription:
-    "Official personal portfolio of Gagan Chandra, a B.Tech student at MVGR College of Engineering in Andhra Pradesh, India. Exploring coding, photography, filmmaking, video editing, and creative digital experiences.",
+    "Official personal portfolio of Chebolu Gagan Chandra (Gagan Chandra), a B.Tech student at MVGR College of Engineering in Vizianagaram, Andhra Pradesh, India. Exploring coding, photography, filmmaking, video editing, and creative digital experiences.",
   education: {
     degree: "B.Tech Student (CIC · MVGR'30)",
     college: "MVGR College of Engineering",
