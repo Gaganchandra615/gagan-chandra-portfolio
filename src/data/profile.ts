@@ -60,7 +60,7 @@ export const PROFILE = {
     focus: "B.Tech CIC · Engineering, Technology & Creative Digital Media",
   },
   location: "Vizianagaram, Andhra Pradesh, India",
-  portraitUrl: "/images/gagan-chandra.jpg",
+  portraitUrl: "/images/gagan-chandra-portrait.jpg",
   instagramBio: "🎓 B.TECH CIC | MVGR'30 VZM · ~ 7/08 🥂",
   about:
     "I'm Chebolu Gagan Chandra, a B.Tech student at MVGR College of Engineering with a strong interest in technology and creativity. I enjoy exploring coding, photography, filmmaking, video editing and content creation. I love learning new things, experimenting with ideas, capturing moments and turning creativity into meaningful digital experiences.",
