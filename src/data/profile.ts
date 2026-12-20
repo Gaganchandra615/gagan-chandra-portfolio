@@ -48,7 +48,8 @@ export const SITE_URL =
 
 export const PROFILE = {
   name: "Chebolu Gagan Chandra",
-  displayName: "Chebolu GAGAN CHANDRA",
+  aboutName: "CHEBOLU GAGAN CHANDRA",
+  displayName: "CHEBOLU GAGAN CHANDRA",
   headline: "Student. Creator. Explorer.",
   title: "Chebolu Gagan Chandra | B.Tech Student at MVGR College of Engineering",
   metaDescription:

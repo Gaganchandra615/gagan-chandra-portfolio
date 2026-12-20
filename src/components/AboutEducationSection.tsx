@@ -32,7 +32,7 @@ export function AboutEducationSection() {
                 <div className="flex items-center gap-2">
                   <User className="h-4 w-4 text-[#D4AF37]" />
                   <h3 className="font-display text-lg tracking-[0.12em] text-[#F5F2EB] uppercase sm:text-xl">
-                    {PROFILE.name}
+                    {PROFILE.aboutName}
                   </h3>
                 </div>
                 <p className="mt-1 text-xs tracking-[0.14em] text-[#A6A298] uppercase">
