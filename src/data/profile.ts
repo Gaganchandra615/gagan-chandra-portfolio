@@ -47,10 +47,10 @@ export const SITE_URL =
   "https://gaganchandra.vercel.app";
 
 export const PROFILE = {
-  name: "Gagan Chandra",
-  displayName: "GAGAN CHANDRA",
+  name: "Chebolu Gagan Chandra",
+  displayName: "Chebolu GAGAN CHANDRA",
   headline: "Student. Creator. Explorer.",
-  title: "Gagan Chandra | B.Tech Student at MVGR College of Engineering",
+  title: "Chebolu Gagan Chandra | B.Tech Student at MVGR College of Engineering",
   metaDescription:
     "Official personal portfolio of Gagan Chandra, a B.Tech student at MVGR College of Engineering in Andhra Pradesh, India. Exploring coding, photography, filmmaking, video editing, and creative digital experiences.",
   education: {
@@ -63,7 +63,7 @@ export const PROFILE = {
   portraitUrl: "/images/gagan-chandra.jpg",
   instagramBio: "🎓 B.TECH CIC | MVGR'30 VZM · ~ 7/08 🥂",
   about:
-    "I'm Gagan Chandra, a B.Tech student at MVGR College of Engineering with a strong interest in technology and creativity. I enjoy exploring coding, photography, filmmaking, video editing and content creation. I love learning new things, experimenting with ideas, capturing moments and turning creativity into meaningful digital experiences.",
+    "I'm Chebolu Gagan Chandra, a B.Tech student at MVGR College of Engineering with a strong interest in technology and creativity. I enjoy exploring coding, photography, filmmaking, video editing and content creation. I love learning new things, experimenting with ideas, capturing moments and turning creativity into meaningful digital experiences.",
   // Optional email — configure via NEXT_PUBLIC_CONTACT_EMAIL or replace empty string when ready.
   email: process.env.NEXT_PUBLIC_CONTACT_EMAIL || "",
   // Optional WhatsApp number with country code, digits only (e.g. "919876543210")
